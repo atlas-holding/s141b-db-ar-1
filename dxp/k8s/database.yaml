@@ -39,7 +39,7 @@ spec:
     spec:
       containers:
         - name: s141b-db
-          image: harbor.dxp/dxp/s141b-db:latest
+          image: harbor.harbor.svc.cluster.local/dxp/s141b-db:a423a65
           imagePullPolicy: Always
           ports:
             - containerPort: 5432
